@@ -1,0 +1,11 @@
+[package]
+name = "intel-mkl-test"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = ["intel-mkl-src/mkl-dynamic-lp64-seq"]
+
+[dependencies.intel-mkl-src]
+version = "0.8.1"
+default-features = false
